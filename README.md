@@ -11,7 +11,7 @@ This document follows RFC-style conventions (section numbering, MUST/SHOULD/MAY 
 ## Quick Links
 
 - [Draft 00 Specification](docs/draft-guan-emoji-mnemonic-00.md)
-- [Reference Implementation](https://github.com/sagelabs-dev/passgen) — `generate_emoji_phrase()` in `@sagelabs/passgen`
+- [Reference Implementation](https://github.com/retiform-labs/passgen) — `generate_emoji_phrase()` in `@retiform/passgen`
 
 ## Authorship
 
@@ -55,4 +55,4 @@ If rfc-emoji-mnemonic is useful to you, consider supporting its continued develo
 
 ---
 
-Crafted with ❤️ by [Sage Labs](https://sagelabs.dev)
+Crafted with ❤️ by [Retiform Labs](https://retiform.dev)
