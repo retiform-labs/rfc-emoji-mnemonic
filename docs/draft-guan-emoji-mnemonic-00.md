@@ -222,7 +222,7 @@ This document makes no requests of IANA. Future versions may register symbol set
 ## Author's Address
 
 Guan
-Email: just.guan@proton.me
+Email: guan@retiform.dev
 GitHub: https://github.com/retiform-labs
 
 With acknowledgment to Freeman King, who posed the challenge that this specification answers.
