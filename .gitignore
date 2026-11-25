@@ -4,3 +4,7 @@ node_modules/
 *.swo
 *~
 .env
+
+# Python tooling (tools/*.py)
+__pycache__/
+*.pyc
